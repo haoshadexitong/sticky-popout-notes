@@ -1485,9 +1485,9 @@ test("P1-7 Win32 后台助手：空闲不锁 1ms 时钟（仅拖拽期间获取�
   assert.ok(csharp.includes("SanitizeProtocolLine"));
   assert.ok(psScript.includes('-replace "[\\r\\n]+", " "'));
 
-  // 4. 简体中文 warning 文案校验（无残留英文提示）
+  // 4. 简体中文 warning 文案校验（无残留英文提示，覆盖 Windows 缺失句柄与非 Windows 桌面层提示）
   const bridge = new zorder.WindowsDesktopZOrderBridge();
-  const invalidRes = await bridge.applyWindowPinMode(null, "top", false);
+  const invalidRes = await bridge.applyWindowPinMode(null, "desktop", false);
   assert.equal(invalidRes.ok, false);
   assert.ok(invalidRes.warning && /[\u4e00-\u9fa5]/.test(invalidRes.warning));
   assert.ok(!invalidRes.warning.includes("is unavailable"));

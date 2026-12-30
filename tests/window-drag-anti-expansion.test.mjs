@@ -2270,7 +2270,10 @@ test("零跟手延迟架构验证 1：TransparentStickyWindowController 拖拽�
     // 1) peekControllerByKey 与缓存 getNativeHwnd 必须 100% 零 sendSync
     const peeked = mgr.peekControllerByKey(identity.key);
     assert.equal(peeked, ctrl);
-    assert.equal(ctrl.getNativeHwnd(), BigInt(778899));
+    assert.equal(
+      ctrl.getNativeHwnd(),
+      process.platform === "win32" ? BigInt(778899) : null
+    );
     assert.equal(isDestroyedSyncCalls, 0, "peekControllerByKey 严禁调用 isDestroyed sendSync");
     assert.equal(webContentsDestroyedSyncCalls, 0);
     assert.equal(nativeHandleCalls, process.platform === "win32" ? 1 : 0);

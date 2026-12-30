@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs",
     "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
-    "test": "node --test tests/*.test.mjs",
+    "test": "node scripts/run-tests.mjs",
     "deploy:local": "npm run build && node scripts/deploy-local.mjs",
     "deploy:local:only": "node scripts/deploy-local.mjs",
     "deploy:local:migrate": "npm run build && node scripts/deploy-local.mjs --migrate-sticky-frontmatter"
