@@ -1,11 +1,15 @@
 {
   "name": "sticky-popout-notes",
-  "version": "0.6.9",
-  "description": "Open Markdown notes as lightweight sticky pop-out windows.",
+  "version": "0.9.0",
+  "description": "将 Markdown 笔记一键弹出为轻量透明桌面便签，支持纯净零属性正文、防 Win+D 贴桌面壁纸层与独立常驻模式。",
   "main": "main.js",
   "scripts": {
     "dev": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs",
-    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node --test tests/*.test.mjs",
+    "deploy:local": "npm run build && node scripts/deploy-local.mjs",
+    "deploy:local:only": "node scripts/deploy-local.mjs",
+    "deploy:local:migrate": "npm run build && node scripts/deploy-local.mjs --migrate-sticky-frontmatter"
   },
   "keywords": [
     "obsidian",
@@ -14,6 +18,14 @@
   ],
   "author": "BIG_GOOSE",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haoshadexitong/sticky-popout-notes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haoshadexitong/sticky-popout-notes/issues"
+  },
+  "homepage": "https://github.com/haoshadexitong/sticky-popout-notes#readme",
   "devDependencies": {
     "@types/node": "^20.11.30",
     "builtin-modules": "^3.3.0",

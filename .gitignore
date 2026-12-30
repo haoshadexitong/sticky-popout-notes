@@ -1,5 +1,7 @@
 node_modules/
 main.js
+sticky-transparent-preload.cjs
+tests/.cache/
 *.zip
 *.sha256.txt
 release/
@@ -23,3 +25,10 @@ menu_foot.md
 v032-sticky-controls-test.md
 粘贴的文本*
 pasted-text*
+.deploy-local.json
+sticky-win32-helper.ps1
+sticky-state.json
+**/sticky-state.json
+.sticky-notes-state.json
+**/.sticky-notes-state.json
+*.tmp

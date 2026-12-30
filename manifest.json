@@ -1,9 +1,9 @@
 {
   "id": "sticky-popout-notes",
-  "name": "Sticky Popout Notes",
-  "version": "0.6.9",
+  "name": "桌面透明便签",
+  "version": "0.9.0",
   "minAppVersion": "1.5.0",
-  "description": "Open Markdown notes as lightweight sticky pop-out windows.",
+  "description": "将 Markdown 笔记一键弹出为轻量透明桌面便签，支持纯净零属性正文、防 Win+D 贴桌面壁纸层、脱离 Obsidian 独立常驻、待办勾选与外部实时智能合并。",
   "author": "BIG_GOOSE",
   "isDesktopOnly": true
 }

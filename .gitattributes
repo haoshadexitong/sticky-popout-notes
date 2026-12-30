@@ -1,0 +1,27 @@
+# 统一跨平台文本行尾规范，消除 Git CRLF/LF 警告
+* text=auto eol=lf
+
+# 源码、配置与文档统一使用 LF
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# PowerShell 脚本使用 CRLF（兼容 Windows PowerShell 5.1）
+*.ps1 text eol=crlf
+
+# 二进制文件
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.lnk binary
